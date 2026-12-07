@@ -1,0 +1,12 @@
+package com.example.vietnamglasswidget.data
+
+data class WeatherData(val location: String, val temperatureC: Int, val description: String, val icon: Int)
+
+object WeatherDataProvider {
+    fun current(): WeatherData = WeatherData(
+        location = "Hà Nội",
+        temperatureC = 25,
+        description = "Rain",
+        icon = com.example.vietnamglasswidget.R.drawable.ic_weather_rain
+    )
+}

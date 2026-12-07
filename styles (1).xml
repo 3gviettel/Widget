@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.VietnamGlassWidget" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#FFE08A</item>
+        <item name="android:navigationBarColor">#101018</item>
+    </style>
+    <style name="WidgetTime"><item name="android:textColor">@color/gold</item><item name="android:textSize">34sp</item><item name="android:textStyle">bold</item><item name="android:maxLines">1</item></style>
+    <style name="WidgetDate"><item name="android:textColor">@color/cream</item><item name="android:textSize">11sp</item></style>
+    <style name="WidgetLunar"><item name="android:textColor">@color/muted</item><item name="android:textSize">10sp</item></style>
+    <style name="WidgetSmall"><item name="android:textColor">@color/cream</item><item name="android:textSize">10sp</item><item name="android:gravity">center</item></style>
+    <style name="WidgetTemp"><item name="android:textColor">@color/gold</item><item name="android:textSize">20sp</item><item name="android:textStyle">bold</item></style>
+    <style name="WidgetMetric"><item name="android:textColor">@color/gold</item><item name="android:textSize">22sp</item><item name="android:textStyle">bold</item></style>
+</resources>
